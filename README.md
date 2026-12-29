@@ -1,11 +1,15 @@
 ﻿# HuntCore Resource Pack
 
-Java Edition resource pack (pack_format 97, Minecraft 26.3) for the HuntCore server.
+Java Edition resource pack (resource formats 46-104, i.e. Minecraft 1.21.4 through 26.4.1; built on pack_format 97 / 26.3) for the HuntCore server.
 
 - `HuntCore_ResourcePack.zip` - custom gear (19 items, CMD 7101-7119), boss/mob rig parts (7201-7216), altar cores & spawn crystal (7217-7220), 12 worn armor equipment layers, Bedrock companion content.
-- SHA1: `bd89ffb201c875e6dd6a186e8fe84954f502d6d9`
+- SHA1: `11d77dbb93a85f9a3953671a40dcbeb2dcc3e09f`
 
 Direct URL: https://raw.githubusercontent.com/saootikim/huntcore-resourcepack/main/HuntCore_ResourcePack.zip
+
+## Missing-texture fix (26.4.1)
+- Item model definitions and model textures were referenced with the `huntcore:` namespace even though the files live in `assets/minecraft/models/item/huntcore` and `assets/minecraft/textures/item/huntcore`. They now use `minecraft:item/huntcore/...`, so item icons, held weapons, rig parts, altar cores and the spawn crystal resolve instead of rendering as purple/black missing-texture cubes.
+- `pack.mcmeta` now accepts resource formats 46-104 (`26.3` = 97, `26.4.1` = 104). Previously the max was 97, so players on 26.4.1 had the pack rejected as incompatible and never applied.
 
 ## Phase 2 additions
 - Complete netherite armor sets (guardian / priest / abyss) with per-piece worn equipment textures and matching Bedrock attachables.
